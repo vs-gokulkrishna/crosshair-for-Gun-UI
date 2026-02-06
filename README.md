@@ -60,5 +60,3 @@ This project aims to automatically start a Raspberry Pi camera feed with a green
 * This setup assumes you are running a graphical environment on your Raspberry Pi.
 * The `cv2.setWindowProperty` method for fullscreen might behave slightly differently depending on your window manager.
 
-## Author
-Dhinoj DS
